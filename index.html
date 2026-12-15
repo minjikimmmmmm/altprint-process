@@ -4,12 +4,14 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>얼터너티브 프린트 과정 영상</title>
 <style>
+@font-face{font-family:"MICE";src:local("IncheonMICEOTF-Md"),local("인천마이스 OTF Medium"),local("IncheonMICE OTF Medium");font-weight:500}
+@font-face{font-family:"MICE";src:local("IncheonMICEOTF-Bd"),local("인천마이스 OTF Bold"),local("IncheonMICE OTF Bold");font-weight:700}
 @font-face{font-family:"Pretendard";src:url("Pretendard-Medium.ttf") format("truetype");font-weight:500}
 @font-face{font-family:"Pretendard";src:url("Pretendard-Bold.otf") format("opentype");font-weight:700}
 :root{--paper:#F0EDE8;--ink:#3E3530;--ink3:#7D6F66}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:100%;height:100%;background:#FFFFFF;overflow:hidden}
-body{font-family:"Pretendard",sans-serif;font-weight:500;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;user-select:none}
+body{font-family:"MICE","Pretendard",sans-serif;font-weight:500;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;user-select:none}
 .row{display:flex;gap:3.6vh}
 .col{display:flex;flex-direction:column;gap:1.2vh}
 .name{font-weight:700;font-size:2.3vh;letter-spacing:-0.01em;transition:opacity .4s}
