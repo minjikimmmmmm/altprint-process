@@ -36,9 +36,9 @@ body{font-family:"MICE","Pretendard",sans-serif;font-weight:500;color:var(--ink)
 .again svg{width:2.4vh;height:2.4vh;fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .col.on .again{display:flex}
 /* 위쪽 안내: 옆 화면에서 체험하기 전에 이 영상을 먼저 보도록 */
-.intro{display:flex;flex-direction:column;align-items:center;gap:0.6vh;margin-bottom:5vh;text-align:center}
+.intro{display:flex;flex-direction:column;align-items:center;gap:0.6vh;margin-bottom:3.6vh;text-align:center}
 .intro .en{font-size:1.5vh;letter-spacing:0.22em;color:var(--ink3);text-transform:lowercase}
-.intro .ko{font-weight:700;font-size:4.4vh;line-height:1.32;margin-bottom:0.6vh;background:#F4F1EC;padding:1.6vh 4vh;border-radius:2.4vh;letter-spacing:-0.02em}
+.intro .ko{font-weight:700;font-size:3.7vh;line-height:1.32;margin-bottom:0.6vh;background:#F4F1EC;padding:1.4vh 3.6vh;border-radius:2.2vh;letter-spacing:-0.02em}
 .intro .sub{font-size:1.9vh;line-height:1.45;color:var(--ink3)}
 /* 남은 시간: 영상 맨 아래 얇은 진행 막대 (숫자 없이) */
 .remain{position:absolute;left:50%;bottom:2vh;transform:translateX(-50%);z-index:3;display:none;align-items:center;gap:0.8vh;
@@ -71,7 +71,7 @@ body{font-family:"MICE","Pretendard",sans-serif;font-weight:500;color:var(--ink)
 .remote{font-size:1.9vh;line-height:1.45;color:var(--ink3)}
 .remote b{display:inline-flex;align-items:center;justify-content:center;width:3vh;height:3vh;border-radius:50%;border:0.2vh solid var(--ink);font-size:1.3vh;font-weight:600}
 .steps-t,.steps{display:none!important}
-.credit{margin-top:2.4vh;font-size:1.4vh;color:var(--ink3);letter-spacing:0.01em}
+.credit{margin-top:3.4vh;font-size:1.4vh;color:var(--ink3);letter-spacing:0.01em}
 </style></head>
 <body>
 <div class="intro">
@@ -138,7 +138,7 @@ PANELS.forEach((p,k)=>{
   col.querySelector('.again').addEventListener('click',e=>{e.stopPropagation();restart(k);});
   row.appendChild(col); cols.push(col);
 });
-document.getElementById('credit').textContent='영상 출처 (YouTube)   '+PANELS.map(p=>p.name+' · '+p.credit).join('   |   ');
+document.getElementById('credit').textContent='영상 출처 (YouTube)   '+PANELS.map(p=>p.name+' '+p.credit).join('  /  ');
 
 // 파일을 더블클릭해서(file://) 열면 유튜브가 재생을 막아요(오류 153). 그때는 안내만 보여 줘요.
 if(location.protocol==='file:'){
